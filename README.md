@@ -11,7 +11,7 @@ Video Demo: https://youtu.be/LMjnWGQWUfo
 
 ## Installation
 
-1. Clone the repository
+1. Clone the repository:
    git clone https://github.com/nhapham03/DogReplica.git
 2. Install dependencies:
    npm install
