@@ -1,0 +1,30 @@
+{
+  "name": "dogreplicawithexpress",
+  "version": "1.0.0",
+  "description": "Dog API Replica using Express and NodeJS",
+  "keywords": [
+    "Dog",
+    "API",
+    "Express",
+    "NodeJS"
+  ],
+  "homepage": "https://github.com/nhapham03/DogReplica#readme",
+  "bugs": {
+    "url": "https://github.com/nhapham03/DogReplica/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nhapham03/DogReplica.git"
+  },
+  "license": "ISC",
+  "author": "Nha",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
